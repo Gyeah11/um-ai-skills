@@ -45,3 +45,9 @@ Say "not now" to skip one opportunity, "no suggestions for this task" to skip a 
 Practice stays out of shared messages, generated work products, incident response, safety-critical decisions and approval requests. If the assistant can't establish that a chat is private and interactive, it should skip practice. These are instructions for a model, not enforced privacy controls. Use fictional or sanitized examples.
 
 These independent adaptations draw on Shinzen Young's [Happiness Grid](https://www.shinzen.org/wp-content/uploads/2020/09/Happiness.pdf) and [Unified Mindfulness](https://unifiedmindfulness.com/). See the [practice maps](skills/um-pause/references/practice.md) and [rehearsal examples](skills/um-rehearse/references/examples.md) for sources and limits. No affiliation or endorsement is implied.
+
+## License
+
+The [MIT License](LICENSE) covers only this project's original instructions, examples and documentation. It grants no rights to third-party material or trademarks.
+
+Check each source's terms before reusing its text. The [Unified Mindfulness Wiki](https://wiki.unifiedmindfulness.com/index.php/Main_Page) lists [CC BY-NC-ND 4.0](https://creativecommons.org/licenses/by-nc-nd/4.0/) unless otherwise noted.
